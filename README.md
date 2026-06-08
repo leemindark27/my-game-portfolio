@@ -68,10 +68,19 @@
 
 ## Miền Di Sản
 
-- **Thể loại:** Puzzle / Cultural Game  
+- **Thể loại:** 
 - **Công nghệ:** Unity 2022  
 - **Vai trò:**  
   - Lập trình core gameplay  
   - Hệ thống âm thanh  
   - Fix bug  
 - **Video Demo:** [Xem tại đây](https://youtu.be/7KJqWpqu98M)
+---
+## Marble Clash
+- **Thể loại:** Puzzle / Cultural Game  
+- **Công nghệ:** Unity 2022  
+- **Vai trò:**  
+  - Lập trình core gameplay  
+  - Hệ thống âm thanh  
+  - Fix bug  
+- **Video Demo:** [Xem tại đây](https://youtube.com/shorts/s_Xk6t3t3U0)
