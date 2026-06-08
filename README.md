@@ -83,4 +83,5 @@
   - Lập trình core gameplay  
   - Hệ thống âm thanh  
   - Fix bug  
+- **Google Play:** [Tải tại đây](https://play.google.com/store/apps/details?id=com.pl.marble.clash.connect.out.master&hl=vi)  
 - **Video Demo:** [Xem tại đây](https://youtube.com/shorts/s_Xk6t3t3U0)
