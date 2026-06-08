@@ -77,7 +77,7 @@
 - **Video Demo:** [Xem tại đây](https://youtu.be/7KJqWpqu98M)
 ---
 ## Marble Clash
-- **Thể loại:** Puzzle / Cultural Game  
+- **Thể loại:** Puzzle   
 - **Công nghệ:** Unity 2022  
 - **Vai trò:**  
   - Lập trình core gameplay  
@@ -85,3 +85,10 @@
   - Fix bug  
 - **Google Play:** [Tải tại đây](https://play.google.com/store/apps/details?id=com.pl.marble.clash.connect.out.master&hl=vi)  
 - **Video Demo:** [Xem tại đây](https://youtube.com/shorts/s_Xk6t3t3U0)
+## Belt Sort
+- **Thể loại:** Puzzle
+- **Công nghệ:** Unity 2022  
+- **Vai trò:**  
+  - Lập trình core gameplay  
+  - Fix bug  
+- **Video Demo:** [Xem tại đây](https://youtu.be/iQ-kdM6IBlU?si=AtZEidcrU_HLcFqT)
